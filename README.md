@@ -67,7 +67,7 @@ Cada estudo elegível foi pontuado de `0` a `1,0` em cinco critérios (nota máx
 
 ## Estudos Primários Incluídos (12)
 
-| ID | Estudo (Ano) | Modelos / Base | Arquitetura | Datasets | Métricas (F1) | QA |
+| ID | Estudo (Ano) | Modelos / Base | Arquitetura | Conjuntos de dados | Métricas reportadas | QA |
 | :--- | :--- | :--- | :--- | :--- | :--- | :---: |
 | **S03** | Jiang et al. (2026) | GPT-4o, Gemini-2.5-Flash, DeepSeek-Chat, Qwen2.5-Coder-32B | RAG + Prompt XML + Verificação Formal | Lustre examples, Kind2, VeCoGen, WSDS | 85,1%–88,4% | 5,0 |
 | **S04** | Ali et al. (2025) | Llama 3, M3-Embedding | RAG híbrido (BM25 + vetor + grafo Neo4j) | eTour, iTrust, SMOS, eANCI | 20,9%–33,4% | 5,0 |
@@ -88,9 +88,22 @@ Cada estudo elegível foi pontuado de `0` a `1,0` em cinco critérios (nota máx
 
 ## Estrutura do Repositório
 
-- [`protocolo-rsl.pdf`](protocolo-rsl.pdf): protocolo da revisão sistemática.
-- [`articles.csv`](articles.csv): registros bibliográficos em formato CSV, incluindo títulos, autores, resumos, DOI, palavras-chave e notas.
-- [`RSL - Qualidade de Software (LLMs e RAG).xlsx`](<RSL - Qualidade de Software (LLMs e RAG).xlsx>): planilha mestra contendo todas as etapas da RSL distribuídas em 5 abas:
+```text
+.
+├── figures-colab-code/
+│   ├── figure1.py
+│   └── figure2.py
+├── README.md
+├── articles.csv
+├── protocolo-rsl.pdf
+└── RSL - Qualidade de Software (LLMs e RAG).xlsx
+```
+
+- [`figures-colab-code/`](figures-colab-code/): scripts Python para gerar as figuras de resultados de F1 (`figure1.py`, saída `figura_f1.pdf`) e limitações (`figure2.py`, saída `figura_qp3.pdf`).
+- [`README.md`](README.md): visão geral do estudo e dos artefatos.
+- [`articles.csv`](articles.csv): registros bibliográficos com títulos, autores, resumos, DOI, palavras-chave e notas.
+- [`protocolo-rsl.pdf`](protocolo-rsl.pdf): protocolo da revisão sistemática, incluindo as strings de busca.
+- [`RSL - Qualidade de Software (LLMs e RAG).xlsx`](<RSL - Qualidade de Software (LLMs e RAG).xlsx>): planilha mestra com cinco abas:
   1. `1_Controle_PRISMA`: quantitativos por base de dados e funil de seleção PRISMA.
   2. `2_Divisao_17_Artigos`: metadados completos (ID, responsável, ano, título, autores, DOI/link e status) dos 17 estudos lidos na íntegra.
   3. `3_Avaliacao_Qualidade_QA`: pontuação detalhada em `QA1`–`QA5`, decisão final (`Incluir` / `Excluir`) e observações críticas.
