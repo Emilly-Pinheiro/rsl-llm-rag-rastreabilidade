@@ -88,8 +88,9 @@ Cada estudo elegível foi pontuado de `0` a `1,0` em cinco critérios (nota máx
 
 ## Estrutura do Repositório
 
-- `README.md`: documentação geral da revisão sistemática e dos artefatos.
-- `RSL - Qualidade de Software (LLMs e RAG).xlsx`: planilha mestra contendo todas as etapas da RSL distribuídas em 5 abas:
+- [`protocolo-rsl.pdf`](protocolo-rsl.pdf): protocolo da revisão sistemática.
+- [`articles.csv`](articles.csv): registros bibliográficos em formato CSV, incluindo títulos, autores, resumos, DOI, palavras-chave e notas.
+- [`RSL - Qualidade de Software (LLMs e RAG).xlsx`](<RSL - Qualidade de Software (LLMs e RAG).xlsx>): planilha mestra contendo todas as etapas da RSL distribuídas em 5 abas:
   1. `1_Controle_PRISMA`: quantitativos por base de dados e funil de seleção PRISMA.
   2. `2_Divisao_17_Artigos`: metadados completos (ID, responsável, ano, título, autores, DOI/link e status) dos 17 estudos lidos na íntegra.
   3. `3_Avaliacao_Qualidade_QA`: pontuação detalhada em `QA1`–`QA5`, decisão final (`Incluir` / `Excluir`) e observações críticas.
